@@ -1,0 +1,8 @@
+{
+  "name": "otel-claude-langfuse",
+  "version": "1.0.0",
+  "description": "Emit Claude Code hook transcript summaries as Langfuse-compatible OTLP spans through the local OpenTelemetry Collector",
+  "author": {
+    "name": "Local"
+  }
+}

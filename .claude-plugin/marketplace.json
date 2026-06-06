@@ -1,0 +1,24 @@
+{
+  "name": "otel-claude-langfuse",
+  "owner": {
+    "name": "Local"
+  },
+  "metadata": {
+    "description": "Local Claude Code telemetry plugin marketplace for Langfuse-compatible OTLP Stop-hook spans",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "otel-claude-langfuse",
+      "description": "Emit Claude Code Stop-hook transcript summaries as Langfuse-compatible OTLP spans through the local OpenTelemetry Collector",
+      "version": "1.0.0",
+      "author": {
+        "name": "Local"
+      },
+      "source": "./plugins/otel-claude-langfuse",
+      "category": "telemetry",
+      "strict": false
+    }
+  ]
+}

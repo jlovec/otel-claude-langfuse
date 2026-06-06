@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/hooks/emit_stop_otlp.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
